@@ -38,3 +38,7 @@ npm run lint
 | `types/index.ts` | Shared TypeScript types |
 
 Sample PDFs to upload are in the backend repo under `sample-data/pdf/`. All clinic data is fictional.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
